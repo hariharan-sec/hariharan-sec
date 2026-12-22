@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="Hariharan C — Cybersecurity student and aspiring ethical hacker" width="100%"></p>
 
+<p align="center"><a href="https://hariharan-sec.github.io/hariharan-portfolio/"><strong>Visit my cybersecurity portfolio ↗</strong></a></p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Cybersecurity-0891b2?style=flat-square" alt="Cybersecurity">
   <img src="https://img.shields.io/badge/Interest-AI%20Security-164e63?style=flat-square" alt="AI Security">
