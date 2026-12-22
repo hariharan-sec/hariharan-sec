@@ -18,11 +18,11 @@ I am a second-year B.E. Computer Science and Engineering (Cybersecurity) student
 
 | Project | Focus | Technology |
 | --- | --- | --- |
-| [RepoSentinel](https://github.com/harihara42798-oss/RepoSentinel) | Repository security indicators and commit comparison | Python, Git |
-| [TraceLoom](https://github.com/harihara42798-oss/TraceLoom) | Authentication log investigation and evidence timelines | JavaScript |
-| [FileFort](https://github.com/harihara42798-oss/FileFort) | File integrity snapshots and change detection | Python, SHA-256 |
-| [PromptGuard AI](https://github.com/harihara42798-oss/PromptGuard-AI) | Heuristic prompt injection screening | Python, FastAPI |
-| [PhishLens AI](https://github.com/harihara42798-oss/PhishLens-AI) | Rule-based phishing indicator analysis | Python, FastAPI |
+| [RepoSentinel](https://github.com/hariharan-sec/RepoSentinel) | Repository security indicators and commit comparison | Python, Git |
+| [TraceLoom](https://github.com/hariharan-sec/TraceLoom) | Authentication log investigation and evidence timelines | JavaScript |
+| [FileFort](https://github.com/hariharan-sec/FileFort) | File integrity snapshots and change detection | Python, SHA-256 |
+| [PromptGuard AI](https://github.com/hariharan-sec/PromptGuard-AI) | Heuristic prompt injection screening | Python, FastAPI |
+| [PhishLens AI](https://github.com/hariharan-sec/PhishLens-AI) | Rule-based phishing indicator analysis | Python, FastAPI |
 
 These repositories contain educational prototypes, not production security products.
 
@@ -54,11 +54,11 @@ These repositories contain educational prototypes, not production security produ
 
 ## GitHub activity
 
-<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=harihara42798-oss&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" alt="GitHub activity statistics"></p>
+<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=hariharan-sec&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" alt="GitHub activity statistics"></p>
 
 ## Connect
 
-[GitHub profile](https://github.com/harihara42798-oss) · [Portfolio repository](https://github.com/harihara42798-oss/hariharan-portfolio)
+[GitHub profile](https://github.com/hariharan-sec) · [Portfolio repository](https://github.com/hariharan-sec/hariharan-portfolio)
 
 Open to learning opportunities, cybersecurity internships and collaborative projects.
 
